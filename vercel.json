@@ -1,6 +1,27 @@
 {
   "cleanUrls": true,
-  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/dashboard",
+      "destination": "/login",
+      "permanent": false
+    },
+    {
+      "source": "/dashboard/:path*",
+      "destination": "/login",
+      "permanent": false
+    },
+    {
+      "source": "/admin",
+      "destination": "/login",
+      "permanent": false
+    },
+    {
+      "source": "/admin/:path*",
+      "destination": "/login",
+      "permanent": false
+    }
+  ],
   "rewrites": [
     {
       "source": "/(.*)",
